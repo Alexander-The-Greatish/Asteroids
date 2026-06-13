@@ -1,1 +1,12 @@
 game_state.jsonl
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
